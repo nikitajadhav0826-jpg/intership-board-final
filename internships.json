@@ -1,0 +1,461 @@
+{
+  "organisation": "Tarang Learning Collective",
+  "internships": [
+    {
+      "id": "INT-101",
+      "title": "Frontend Intern",
+      "domain": "Full Stack Development",
+      "mode": "Remote",
+      "location": "India",
+      "skills": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "openings": 3,
+      "team": "Learning Platform",
+      "summary": "Build and test features for the learning platform that volunteers and students use every week.",
+      "duration_weeks": 6,
+      "apply_by": "2027-02-11",
+      "applications_open": true,
+      "organisation": "Tarang Learning Collective"
+    },
+    {
+      "id": "INT-102",
+      "title": "API Engineering Intern",
+      "domain": "Full Stack Development",
+      "mode": "Hybrid",
+      "location": "Pune",
+      "skills": [
+        "Node.js",
+        "SQL",
+        "Testing"
+      ],
+      "openings": 2,
+      "team": "Learning Platform",
+      "summary": "Build and test features for the learning platform that volunteers and students use every week.",
+      "duration_weeks": 12,
+      "apply_by": "2027-02-03",
+      "applications_open": true,
+      "organisation": "Tarang Learning Collective"
+    },
+    {
+      "id": "INT-103",
+      "title": "UI/UX Intern",
+      "domain": "UI/UX",
+      "mode": "Remote",
+      "location": "India",
+      "skills": [
+        "Figma",
+        "Research",
+        "Accessibility"
+      ],
+      "openings": 1,
+      "team": "Learning Platform",
+      "summary": "Research, design and test screens with real learners, then hand clear specs to developers.",
+      "duration_weeks": 4,
+      "apply_by": "2027-01-01",
+      "applications_open": true,
+      "organisation": "Tarang Learning Collective"
+    },
+    {
+      "id": "INT-104",
+      "title": "Data Analyst Intern",
+      "domain": "Data Analytics",
+      "mode": "On-site",
+      "location": "Bengaluru",
+      "skills": [
+        "Excel",
+        "SQL",
+        "Data visualisation"
+      ],
+      "openings": 2,
+      "team": "Programmes",
+      "summary": "Turn programme records into clean tables and simple dashboards that coordinators can trust.",
+      "duration_weeks": 8,
+      "apply_by": "2026-12-28",
+      "applications_open": true,
+      "organisation": "Tarang Learning Collective"
+    },
+    {
+      "id": "INT-105",
+      "title": "Security Operations Intern",
+      "domain": "Cyber Security",
+      "mode": "Remote",
+      "location": "India",
+      "skills": [
+        "Linux",
+        "Logs",
+        "Networking"
+      ],
+      "openings": 1,
+      "team": "Infrastructure",
+      "summary": "Help the small infrastructure team watch logs, fix weak settings and teach safe habits.",
+      "duration_weeks": 12,
+      "apply_by": "2027-01-09",
+      "applications_open": true,
+      "organisation": "Tarang Learning Collective"
+    },
+    {
+      "id": "INT-106",
+      "title": "Accessibility Tester Intern",
+      "domain": "UI/UX",
+      "mode": "Remote",
+      "location": "India",
+      "skills": [
+        "Accessibility",
+        "Screen readers",
+        "WCAG"
+      ],
+      "openings": 2,
+      "team": "Learning Platform",
+      "summary": "Research, design and test screens with real learners, then hand clear specs to developers.",
+      "duration_weeks": 4,
+      "apply_by": "2026-12-26",
+      "applications_open": true,
+      "organisation": "Tarang Learning Collective"
+    },
+    {
+      "id": "INT-107",
+      "title": "Backend Developer Intern",
+      "domain": "Full Stack Development",
+      "mode": "Remote",
+      "location": "India",
+      "skills": [
+        "Node.js",
+        "Express",
+        "SQLite"
+      ],
+      "openings": 2,
+      "team": "Learning Platform",
+      "summary": "Build and test features for the learning platform that volunteers and students use every week.",
+      "duration_weeks": 4,
+      "apply_by": "2027-01-07",
+      "applications_open": true,
+      "organisation": "Tarang Learning Collective"
+    },
+    {
+      "id": "INT-108",
+      "title": "Content Writer Intern",
+      "domain": "Content Writing",
+      "mode": "Remote",
+      "location": "India",
+      "skills": [
+        "Writing",
+        "SEO",
+        "Editing"
+      ],
+      "openings": 3,
+      "team": "Community",
+      "summary": "Write guides, emails and help articles in plain English for first-generation learners.",
+      "duration_weeks": 12,
+      "apply_by": "2027-01-01",
+      "applications_open": false,
+      "organisation": "Tarang Learning Collective"
+    },
+    {
+      "id": "INT-109",
+      "title": "Social Media Intern",
+      "domain": "Digital Marketing",
+      "mode": "Hybrid",
+      "location": "Jaipur",
+      "skills": [
+        "Instagram",
+        "Canva",
+        "Analytics"
+      ],
+      "openings": 2,
+      "team": "Community",
+      "summary": "Plan and measure posts and campaigns that bring new learners to free programmes.",
+      "duration_weeks": 12,
+      "apply_by": "2027-01-24",
+      "applications_open": true,
+      "organisation": "Tarang Learning Collective"
+    },
+    {
+      "id": "INT-110",
+      "title": "Cloud Support Intern",
+      "domain": "Cloud Computing",
+      "mode": "Remote",
+      "location": "India",
+      "skills": [
+        "Linux",
+        "Networking",
+        "AWS"
+      ],
+      "openings": 1,
+      "team": "Infrastructure",
+      "summary": "Keep the platform running: deployments, backups, monitoring and cost checks.",
+      "duration_weeks": 12,
+      "apply_by": "2027-02-21",
+      "applications_open": true,
+      "organisation": "Tarang Learning Collective"
+    },
+    {
+      "id": "INT-111",
+      "title": "Python Automation Intern",
+      "domain": "Python Development",
+      "mode": "Remote",
+      "location": "India",
+      "skills": [
+        "Python",
+        "APIs",
+        "Testing"
+      ],
+      "openings": 2,
+      "team": "Infrastructure",
+      "summary": "Write scripts that clean data, call APIs and save the team hours of manual work.",
+      "duration_weeks": 4,
+      "apply_by": "2027-01-17",
+      "applications_open": true,
+      "organisation": "Tarang Learning Collective"
+    },
+    {
+      "id": "INT-112",
+      "title": "React Developer Intern",
+      "domain": "Full Stack Development",
+      "mode": "On-site",
+      "location": "Hyderabad",
+      "skills": [
+        "React",
+        "JavaScript",
+        "CSS"
+      ],
+      "openings": 2,
+      "team": "Learning Platform",
+      "summary": "Build and test features for the learning platform that volunteers and students use every week.",
+      "duration_weeks": 8,
+      "apply_by": "2027-02-10",
+      "applications_open": true,
+      "organisation": "Tarang Learning Collective"
+    },
+    {
+      "id": "INT-113",
+      "title": "UX Research Intern",
+      "domain": "UI/UX",
+      "mode": "Hybrid",
+      "location": "Kochi",
+      "skills": [
+        "Interviews",
+        "Research",
+        "Figma"
+      ],
+      "openings": 1,
+      "team": "Learning Platform",
+      "summary": "Research, design and test screens with real learners, then hand clear specs to developers.",
+      "duration_weeks": 8,
+      "apply_by": "2027-01-27",
+      "applications_open": true,
+      "organisation": "Tarang Learning Collective"
+    },
+    {
+      "id": "INT-114",
+      "title": "Reporting Analyst Intern",
+      "domain": "Data Analytics",
+      "mode": "Remote",
+      "location": "India",
+      "skills": [
+        "Excel",
+        "Power BI",
+        "SQL"
+      ],
+      "openings": 2,
+      "team": "Programmes",
+      "summary": "Turn programme records into clean tables and simple dashboards that coordinators can trust.",
+      "duration_weeks": 8,
+      "apply_by": "2027-01-22",
+      "applications_open": true,
+      "organisation": "Tarang Learning Collective"
+    },
+    {
+      "id": "INT-115",
+      "title": "Threat Monitoring Intern",
+      "domain": "Cyber Security",
+      "mode": "On-site",
+      "location": "Chennai",
+      "skills": [
+        "SIEM",
+        "Logs",
+        "Linux"
+      ],
+      "openings": 1,
+      "team": "Infrastructure",
+      "summary": "Help the small infrastructure team watch logs, fix weak settings and teach safe habits.",
+      "duration_weeks": 4,
+      "apply_by": "2027-02-02",
+      "applications_open": true,
+      "organisation": "Tarang Learning Collective"
+    },
+    {
+      "id": "INT-116",
+      "title": "SEO Analyst Intern",
+      "domain": "Digital Marketing",
+      "mode": "Remote",
+      "location": "India",
+      "skills": [
+        "SEO",
+        "Search Console",
+        "Content"
+      ],
+      "openings": 1,
+      "team": "Community",
+      "summary": "Plan and measure posts and campaigns that bring new learners to free programmes.",
+      "duration_weeks": 12,
+      "apply_by": "2027-02-24",
+      "applications_open": true,
+      "organisation": "Tarang Learning Collective"
+    },
+    {
+      "id": "INT-117",
+      "title": "Technical Writer Intern",
+      "domain": "Content Writing",
+      "mode": "Hybrid",
+      "location": "Pune",
+      "skills": [
+        "Documentation",
+        "Markdown",
+        "APIs"
+      ],
+      "openings": 1,
+      "team": "Learning Platform",
+      "summary": "Write guides, emails and help articles in plain English for first-generation learners.",
+      "duration_weeks": 6,
+      "apply_by": "2027-02-21",
+      "applications_open": false,
+      "organisation": "Tarang Learning Collective"
+    },
+    {
+      "id": "INT-118",
+      "title": "Data Cleaning Intern",
+      "domain": "Data Analytics",
+      "mode": "Hybrid",
+      "location": "Indore",
+      "skills": [
+        "Python",
+        "pandas",
+        "SQL"
+      ],
+      "openings": 2,
+      "team": "Programmes",
+      "summary": "Turn programme records into clean tables and simple dashboards that coordinators can trust.",
+      "duration_weeks": 4,
+      "apply_by": "2027-02-07",
+      "applications_open": true,
+      "organisation": "Tarang Learning Collective"
+    },
+    {
+      "id": "INT-119",
+      "title": "DevOps Support Intern",
+      "domain": "Cloud Computing",
+      "mode": "Hybrid",
+      "location": "Bengaluru",
+      "skills": [
+        "Docker",
+        "CI/CD",
+        "Linux"
+      ],
+      "openings": 1,
+      "team": "Infrastructure",
+      "summary": "Keep the platform running: deployments, backups, monitoring and cost checks.",
+      "duration_weeks": 12,
+      "apply_by": "2026-12-24",
+      "applications_open": true,
+      "organisation": "Tarang Learning Collective"
+    },
+    {
+      "id": "INT-120",
+      "title": "Full Stack Intern (Evening Batch)",
+      "domain": "Full Stack Development",
+      "mode": "Remote",
+      "location": "India",
+      "skills": [
+        "JavaScript",
+        "Node.js",
+        "SQL"
+      ],
+      "openings": 4,
+      "team": "Learning Platform",
+      "summary": "Build and test features for the learning platform that volunteers and students use every week.",
+      "duration_weeks": 6,
+      "apply_by": "2027-02-21",
+      "applications_open": true,
+      "organisation": "Tarang Learning Collective"
+    },
+    {
+      "id": "INT-121",
+      "title": "Python Data Intern",
+      "domain": "Python Development",
+      "mode": "On-site",
+      "location": "Lucknow",
+      "skills": [
+        "Python",
+        "CSV",
+        "Matplotlib"
+      ],
+      "openings": 1,
+      "team": "Programmes",
+      "summary": "Write scripts that clean data, call APIs and save the team hours of manual work.",
+      "duration_weeks": 8,
+      "apply_by": "2027-02-06",
+      "applications_open": false,
+      "organisation": "Tarang Learning Collective"
+    },
+    {
+      "id": "INT-122",
+      "title": "Security Awareness Intern",
+      "domain": "Cyber Security",
+      "mode": "Hybrid",
+      "location": "Pune",
+      "skills": [
+        "Phishing",
+        "Training",
+        "Writing"
+      ],
+      "openings": 1,
+      "team": "Infrastructure",
+      "summary": "Help the small infrastructure team watch logs, fix weak settings and teach safe habits.",
+      "duration_weeks": 6,
+      "apply_by": "2027-01-10",
+      "applications_open": true,
+      "organisation": "Tarang Learning Collective"
+    },
+    {
+      "id": "INT-123",
+      "title": "Design System Intern",
+      "domain": "UI/UX",
+      "mode": "Remote",
+      "location": "India",
+      "skills": [
+        "Figma",
+        "Components",
+        "Accessibility"
+      ],
+      "openings": 1,
+      "team": "Learning Platform",
+      "summary": "Research, design and test screens with real learners, then hand clear specs to developers.",
+      "duration_weeks": 6,
+      "apply_by": "2026-12-31",
+      "applications_open": true,
+      "organisation": "Tarang Learning Collective"
+    },
+    {
+      "id": "INT-124",
+      "title": "Marketing Analytics Intern",
+      "domain": "Digital Marketing",
+      "mode": "On-site",
+      "location": "Bengaluru",
+      "skills": [
+        "GA4",
+        "Excel",
+        "Reporting"
+      ],
+      "openings": 1,
+      "team": "Community",
+      "summary": "Plan and measure posts and campaigns that bring new learners to free programmes.",
+      "duration_weeks": 12,
+      "apply_by": "2027-02-21",
+      "applications_open": true,
+      "organisation": "Tarang Learning Collective"
+    }
+  ]
+}

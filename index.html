@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Internships | Tarang Learning Collective</title>
+  <meta name="description" content="Search internships and apply securely.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b6e4f'/%3E%3Cpath d='M9 21l5-10 4 7 2-4 3 7z' fill='%23fff'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#results">Skip to internships</a>
+
+  <header class="site-header">
+    <p class="org">Tarang Learning Collective</p>
+    <h1>Internships</h1>
+    <p class="lead">Search open roles and apply in a minute. Your details are checked and stored safely.</p>
+  </header>
+
+  <main>
+    <form class="filters" id="filters" role="search" aria-label="Filter internships" novalidate>
+      <div class="field">
+        <label for="q">Search by role or skill</label>
+        <input id="q" name="q" type="search" autocomplete="off" placeholder="e.g. SQL, Figma, writer">
+      </div>
+      <div class="field">
+        <label for="domain">Domain</label>
+        <select id="domain" name="domain">
+          <option value="">All domains</option>
+          <option>Cloud Computing</option>
+          <option>Content Writing</option>
+          <option>Cyber Security</option>
+          <option>Data Analytics</option>
+          <option>Digital Marketing</option>
+          <option>Full Stack Development</option>
+          <option>Python Development</option>
+          <option>UI/UX</option>
+        </select>
+      </div>
+      <fieldset class="field">
+        <legend>Work mode</legend>
+        <div class="radios">
+          <div class="radio"><input type="radio" id="mode-all" name="mode" value="" checked><label for="mode-all">Any</label></div>
+          <div class="radio"><input type="radio" id="mode-remote" name="mode" value="Remote"><label for="mode-remote">Remote</label></div>
+          <div class="radio"><input type="radio" id="mode-hybrid" name="mode" value="Hybrid"><label for="mode-hybrid">Hybrid</label></div>
+          <div class="radio"><input type="radio" id="mode-onsite" name="mode" value="On-site"><label for="mode-onsite">On-site</label></div>
+        </div>
+      </fieldset>
+    </form>
+
+    <p id="status" class="status" role="status" aria-live="polite"></p>
+
+    <section id="results" aria-labelledby="results-heading" tabindex="-1">
+      <h2 id="results-heading" class="visually-hidden">Results</h2>
+      <div id="state" class="state" hidden></div>
+      <ul id="list" class="cards" aria-busy="false"></ul>
+      <p class="more-row"><button id="more" class="more-btn" type="button" hidden>Load more</button></p>
+    </section>
+
+    <dialog id="apply" aria-labelledby="apply-title">
+      <form id="apply-form" method="dialog" novalidate>
+        <h2 id="apply-title">Apply</h2>
+        <p id="apply-sub" class="apply-sub"></p>
+        <input type="hidden" name="internship_id">
+        <div class="field">
+          <label for="name">Full name</label>
+          <input id="name" name="name" type="text" autocomplete="name" required aria-describedby="name-error">
+          <p id="name-error" class="error" hidden></p>
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-error">
+          <p id="email-error" class="error" hidden></p>
+        </div>
+        <div class="field">
+          <label for="portfolio_url">Portfolio link (optional)</label>
+          <input id="portfolio_url" name="portfolio_url" type="url" placeholder="https://" aria-describedby="portfolio_url-error">
+          <p id="portfolio_url-error" class="error" hidden></p>
+        </div>
+        <div class="field">
+          <label for="message">Why this internship? (optional, up to 1000 characters)</label>
+          <textarea id="message" name="message" rows="4" maxlength="1000" aria-describedby="message-error"></textarea>
+          <p id="message-error" class="error" hidden></p>
+        </div>
+        <p id="form-status" role="alert"></p>
+        <div class="form-actions">
+          <button type="submit" id="send" class="send-btn">Send application</button>
+          <button type="button" id="cancel" class="cancel-btn">Cancel</button>
+        </div>
+      </form>
+    </dialog>
+  </main>
+
+  <footer class="site-footer"><p>Fictional organisation and data for an EdVyro practice task.</p></footer>
+
+  <script defer src="validate-application.js"></script>
+  <script defer src="fetch-json.js"></script>
+  <script defer src="board.js"></script>
+</body>
+</html>
