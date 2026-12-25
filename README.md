@@ -2,7 +2,7 @@
 
 A full stack internship board for a fictional organisation (Tarang Learning Collective). People search open internships, filter them, and apply through a form that is checked in the browser **and** on the server. The API is logged, health-checked and measured.
 
-**Live:** https://intership-api-1.onrender.com/   **Walkthrough:** (add your video link here)   **Tests:** 31 passing
+**Live:**https://intership-board-final.onrender.com   **Walkthrough:** (add your video link here)   **Tests:** 31 passing
 
 Free hosting note: the first request after a pause can take up to a minute.
 
