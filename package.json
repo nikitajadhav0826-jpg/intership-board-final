@@ -1,0 +1,20 @@
+{
+  "name": "internship-board-api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "description": "REST API for the Tarang internship board (EdVyro practice task).",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "seed": "node db/seed.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "compression": "^1.8.2",
+    "express": "^5.1.0"
+  }
+}

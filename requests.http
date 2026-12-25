@@ -1,0 +1,52 @@
+### Internship board API: example requests
+### VS Code: install the "REST Client" extension and click "Send Request" above each block.
+### Or copy the same requests into Postman, Bruno or curl.
+
+@base = http://localhost:4000
+
+### Health
+GET {{base}}/api/health
+
+### List (page 1, 10 per page)
+GET {{base}}/api/internships
+
+### Filter and search
+GET {{base}}/api/internships?domain=Data%20Analytics&mode=Remote&q=sql&page=1&pageSize=5
+
+### One internship
+GET {{base}}/api/internships/INT-101
+
+### Not found (expect 404 and the error envelope)
+GET {{base}}/api/internships/INT-999
+
+### Create (expect 201 and a Location header)
+POST {{base}}/api/internships
+Content-Type: application/json
+
+{
+  "id": "INT-301",
+  "title": "Mobile Developer Intern",
+  "domain": "Full Stack Development",
+  "mode": "Remote",
+  "location": "India",
+  "skills": ["Flutter", "Dart"],
+  "openings": 2,
+  "duration_weeks": 8,
+  "apply_by": "2027-02-15",
+  "applications_open": true
+}
+
+### Create with mistakes (expect 400 with details per field)
+POST {{base}}/api/internships
+Content-Type: application/json
+
+{ "id": "INT-302", "title": "x", "domain": "Space", "mode": "Moon", "location": "India", "skills": [], "openings": 0, "duration_weeks": 8, "apply_by": "2027-02-30" }
+
+### Update part of a record
+PATCH {{base}}/api/internships/INT-102
+Content-Type: application/json
+
+{ "openings": 5 }
+
+### Delete (expect 204, then 404 if you send it again)
+DELETE {{base}}/api/internships/INT-301

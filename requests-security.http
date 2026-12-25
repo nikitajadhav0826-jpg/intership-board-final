@@ -1,0 +1,31 @@
+@base = http://localhost:4000
+
+### Good application (201)
+POST {{base}}/api/internships/INT-101/applications
+Content-Type: application/json
+
+{ "name": "Riya Kulkarni", "email": "riya.k@example.com", "portfolio_url": "https://example.com/riya" }
+
+### Same email in capitals (409 DUPLICATE_APPLICATION)
+POST {{base}}/api/internships/INT-101/applications
+Content-Type: application/json
+
+{ "name": "Riya Kulkarni", "email": "RIYA.K@EXAMPLE.COM" }
+
+### Unsafe link (400)
+POST {{base}}/api/internships/INT-101/applications
+Content-Type: application/json
+
+{ "name": "Test Person", "email": "test@example.com", "portfolio_url": "javascript:alert(1)" }
+
+### Closed internship (409 APPLICATIONS_CLOSED)
+POST {{base}}/api/internships/INT-108/applications
+Content-Type: application/json
+
+{ "name": "Test Person", "email": "test2@example.com" }
+
+### SQL injection attempt in search (200, total 0)
+GET {{base}}/api/internships?q=%27%20OR%201%3D1%20--
+
+### Check the headers
+HEAD {{base}}/api/internships
